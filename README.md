@@ -4,6 +4,9 @@
 [![make.fun bounty](https://img.shields.io/badge/make.fun-best--fishing--game-orange)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![playable](https://img.shields.io/badge/playable-static%20HTML5-blue)](game/index.html)
+[![make.fun bounty](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/hioraeriska/tessa-crane-fishing-v4-20261214/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/hioraeriska/tessa-crane-fishing-v4-20261214/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 Tessa Vale turned the harbor crane into the biggest fishing rod on the coast.
 Land **12 fish worth 900 coins** before the **6:14 ferry** sails — and mind
